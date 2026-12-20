@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pulse: free apps for taking care of yourself</title>
+<meta name="description" content="Pulse, Pulse Rest and Pulse Money: workouts and meals, sleep and mood, spending and bills. Free, no sign-up, and your data stays on your phone.">
+<!-- Link previews (WhatsApp, iMessage, Facebook, X, Slack). Keep og:image an absolute URL under 300 KB. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pulse">
+<meta property="og:title" content="Pulse: free apps for taking care of yourself">
+<meta property="og:description" content="Body, mind and money in three simple apps. Free, no sign-up, and your data stays on your phone.">
+<meta property="og:url" content="https://nchain85-boop.github.io/pulse/">
+<meta property="og:image" content="https://nchain85-boop.github.io/pulse/icons/og-image.jpg">
+<meta property="og:image:secure_url" content="https://nchain85-boop.github.io/pulse/icons/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The three Pulse apps: Pulse, Pulse Rest and Pulse Money">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pulse: free apps for taking care of yourself">
+<meta name="twitter:description" content="Body, mind and money in three simple apps. Free, no sign-up, and your data stays on your phone.">
+<meta name="twitter:image" content="https://nchain85-boop.github.io/pulse/icons/og-image.jpg">
+<meta name="theme-color" content="#1d1613">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preload" href="fonts/outfit-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Outfit;font-weight:700;font-display:swap;src:url(fonts/outfit-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Outfit;font-weight:800;font-display:swap;src:url(fonts/outfit-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f4,#0f0d0c);--card:light-dark(#fff,#1b1715);--ink:light-dark(#1d1613,#f6eee8);--mute:light-dark(#6b5d55,#b0a39a);
+  --line:light-dark(#efe4dc,#2c2522);--well:light-dark(#f4eee8,#231e1b);
+  --body:#ff5a36;--body2:#ff8a3d;--mind:#4a3bc0;--mind2:#7c4dd6;--money:#0b6b4b;--money2:#2fa37a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif}
+a{color:inherit}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.05;margin:0;letter-spacing:-.02em}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--card);padding:10px 14px;border-radius:10px;z-index:9}
+:focus-visible{outline:3px solid var(--body);outline-offset:3px;border-radius:8px}
+
+/* hero */
+header{padding-top:calc(28px + env(safe-area-inset-top));padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:10px;font:800 22px Outfit,sans-serif}
+.brand i{display:flex;gap:4px}.brand i b{width:10px;height:10px;border-radius:50%}
+.hero{padding-top:44px;padding-bottom:34px}
+.hero h1{font-size:clamp(44px,9vw,84px);font-weight:800;max-width:12ch}
+.hero h1 span{background:linear-gradient(90deg,var(--body),var(--mind2) 55%,var(--money2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:clamp(18px,2.6vw,21px);color:var(--mute);max-width:36ch;margin:18px 0 0}
+.promise{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
+.promise li{background:var(--well);border-radius:99px;padding:7px 14px;font-size:15px;font-weight:600}
+
+/* apps */
+.apps{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));padding:12px 0 8px}
+.app{position:relative;overflow:hidden;border-radius:28px;padding:26px 24px 24px;color:#fff;display:flex;flex-direction:column;min-height:330px;isolation:isolate}
+.app::after{content:"";position:absolute;inset:auto -30% -45% auto;width:80%;aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.12);z-index:-1}
+.app.body{background:linear-gradient(160deg,var(--body),var(--body2))}
+.app.mind{background:linear-gradient(160deg,#2e2a8c,var(--mind2))}
+.app.money{background:linear-gradient(160deg,var(--money),var(--money2))}
+.app .tag{font:700 13px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.app .ic{width:56px;height:56px;border-radius:16px;background:rgba(255,255,255,.18);display:grid;place-items:center;margin:16px 0 18px}
+.app .ic svg{width:30px;height:30px}
+.app h2{font-size:34px;font-weight:800}
+.app p{margin:10px 0 0;opacity:.94}
+.app ul{margin:14px 0 22px;padding:0;list-style:none;font-size:15px}
+.app ul li{padding:3px 0 3px 22px;position:relative}.app ul li::before{content:"";position:absolute;left:2px;top:12px;width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.75)}
+.open{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:16px;background:#fff;font:700 17px Outfit,sans-serif;text-decoration:none;padding:0 20px;align-self:flex-start}
+.body .open{color:#c63a1a}.mind .open{color:var(--mind)}.money .open{color:var(--money)}
+.open:hover{transform:translateY(-1px)}
+
+/* your day (read from this phone) */
+#day:empty{display:none}
+.card{background:var(--card);border-radius:24px;padding:20px;margin:16px 0;box-shadow:0 1px 0 var(--line)}
+.card h2{font-size:22px;margin-bottom:6px}
+.muted{color:var(--mute)}
+
+/* how it works */
+.how{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));padding-top:34px;padding-bottom:10px}
+.how h3{font-size:20px;margin-bottom:6px}.how p{margin:0;color:var(--mute);font-size:16px}
+.how .n{font:800 15px Outfit,sans-serif;color:var(--mute);margin-bottom:8px}
+.install{background:var(--well);border-radius:24px;padding:22px;margin:22px 0}
+.install h2{font-size:24px;margin-bottom:8px}.install p{margin:6px 0;color:var(--mute)}
+footer{padding-top:26px;padding-bottom:calc(34px + env(safe-area-inset-bottom));color:var(--mute);font-size:14px}
+@media (prefers-reduced-motion:no-preference){.app{animation:rise .6s cubic-bezier(.2,.8,.2,1) both}.app:nth-child(2){animation-delay:.08s}.app:nth-child(3){animation-delay:.16s}
+  @keyframes rise{from{opacity:0;transform:translateY(16px)}}}
+</style>
+</head>
+<body>
+<a class="skip" href="#apps">Skip to the apps</a>
+<header class="wrap"><div class="brand"><i aria-hidden="true"><b style="background:var(--body)"></b><b style="background:var(--mind2)"></b><b style="background:var(--money2)"></b></i>Pulse</div></header>
+<main>
+  <section class="wrap hero">
+    <h1>Take care of <span>yourself</span>, one day at a time.</h1>
+    <p>Three small, free apps for your body, your mind and your money. They work on their own, and even better together.</p>
+    <ul class="promise"><li>Free</li><li>No sign-up</li><li>No ads or tracking</li><li>Your data stays on your phone</li></ul>
+  </section>
+
+  <section class="wrap" id="apps" aria-label="The Pulse apps">
+    <div class="apps">
+      <article class="app body"><span class="tag">Body</span><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span>
+        <h2>Pulse</h2><p>Workouts and meals with a plan built around you.</p>
+        <ul><li>Your own weekly plan and meal plan</li><li>Progressive overload, PRs and badges</li><li>Streaks, goals and a weekly recap</li></ul>
+        <a class="open" href="https://nchain85-boop.github.io/pulse-fitness/">Open Pulse <span aria-hidden="true">→</span></a></article>
+      <article class="app mind"><span class="tag">Mind</span><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></span>
+        <h2>Pulse Rest</h2><p>A steady sleep schedule and your mood through the day.</p>
+        <ul><li>A ten-second morning check-in</li><li>Wind-down nudges before bed</li><li>See what lifts your mood over time</li></ul>
+        <a class="open" href="https://nchain85-boop.github.io/pulse-rest/">Open Pulse Rest <span aria-hidden="true">→</span></a></article>
+      <article class="app money"><span class="tag">Money</span><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="M16 13h2M3 10h18M6 6l9-3 1 3"/></svg></span>
+        <h2>Pulse Money</h2><p>One number a day: what's safe to spend until payday.</p>
+        <ul><li>Bills covered before you spend</li><li>Two-tap spending log</li><li>Savings goals and a payday recap</li></ul>
+        <a class="open" href="https://nchain85-boop.github.io/pulse-money/">Open Pulse Money <span aria-hidden="true">→</span></a></article>
+    </div>
+  </section>
+
+  <section class="wrap" id="day" aria-live="polite"></section>
+
+  <section class="wrap how" aria-label="Better together">
+    <div><div class="n">Together</div><h3>Your day at a glance</h3><p>Each app shows a small card with the other two, like last night's sleep or what's left to spend today.</p></div>
+    <div><div class="n">Insights</div><h3>See how it connects</h3><p>Do you sleep better on days you train? Spend more after a short night? Pulse spots the pattern from your own logs.</p></div>
+    <div><div class="n">Private</div><h3>Nothing leaves your phone</h3><p>No account and no server. The apps share only simple numbers with each other, on your phone, and one backup file covers all three.</p></div>
+  </section>
+
+  <section class="wrap"><div class="install"><h2>Put Pulse on your home screen</h2>
+    <p><b>Android:</b> open an app, tap the <b>⋮</b> menu, then <b>Install app</b> or <b>Add to Home screen</b>.</p>
+    <p><b>iPhone:</b> open an app in Safari, tap <b>Share</b>, then <b>Add to Home Screen</b>. This also stops Safari clearing your data.</p></div></section>
+</main>
+<footer class="wrap">Pulse apps give general guidance only. They aren't medical or financial advice.</footer>
+<script src="js/family.js?v=1"></script>
+<script>
+// If any Pulse app is used on this phone, show its headline and any insights (read from this phone only).
+(function(){if(typeof FAM==='undefined'||!FAM.used())return;
+  const strip=FAM.strip('none').replace('<h2>Across Pulse</h2>','<h2>Your day across Pulse</h2>').replace(/ target="_blank" rel="noopener"/g,'');
+  document.getElementById('day').innerHTML=strip+FAM.insightsCard('none')})();
+</script>
+</body>
+</html>
