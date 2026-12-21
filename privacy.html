@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<!-- Content Security Policy: only this site's own files load. See docs/security.md. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Privacy notice · Pulse</title>
+<meta name="description" content="How the Pulse apps handle your information: what is stored on your phone, what is sent elsewhere and when, and how to delete it.">
+<meta name="theme-color" content="#1d1613">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/site.css?v=4">
+</head>
+<body class="doc">
+<a class="skip" href="#main">Skip to the notice</a>
+<header class="wrap"><a class="brand" href="./"><i aria-hidden="true"><b class="d-body"></b><b class="d-mind"></b><b class="d-money"></b></i>Pulse</a></header>
+<main id="main" class="wrap prose">
+<h1>Privacy notice</h1>
+<p class="lead">This notice covers the Pulse family: the <a href="./">Pulse home page</a>, Pulse Fitness, Pulse Rest and Pulse Money. Last updated 21 December 2026.</p>
+
+<div class="card summary">
+<h2>The short version</h2>
+<ul>
+<li>There are no accounts, no ads, no analytics and no tracking in any Pulse app.</li>
+<li>Everything you log is stored <b>only in the browser on your phone</b> (or whichever device you use). Pulse has no server and never receives your logs.</li>
+<li>A few things are sent elsewhere, only when you tap them: food searches and barcode lookups in Pulse Fitness go to Open Food Facts, and calendar reminders can open Google Calendar. Details are below.</li>
+<li>You can delete everything at any time from inside each app.</li>
+</ul>
+</div>
+
+<h2 id="stored">What is stored, and where</h2>
+<p>Each app keeps its own data in your browser's local storage on your device:</p>
+<ul>
+<li><b>Pulse Fitness:</b> your plan answers (goal, sex, age, height, weight, activity, training days, equipment, diet), targets, workouts, food you log, weigh-ins, water, habits, badges and settings.</li>
+<li><b>Pulse Rest:</b> your sleep schedule, the nights you log, mood check-ins with any tags and notes, and settings.</li>
+<li><b>Pulse Money:</b> your pay and payday, bills, spending, extra income, savings goals and settings. No bank details are asked for or stored.</li>
+<li><b>Shared family summary:</b> when you use more than one app, each one also saves a small daily summary of numbers only (for example minutes slept, a mood score, whether you trained, amount spent). It never includes notes, names or food. It powers the "Across Pulse" card and the insights. Sample data is never added to it.</li>
+</ul>
+<p>Some of this is health-related information (weight, sleep and mood). It stays on your device and is not sent to Pulse or anyone else.</p>
+
+<h2 id="shared-storage">How the apps share your device's storage</h2>
+<p>All four Pulse sites are served from the same web address (nchain85-boop.github.io). Browsers treat that as one site, so the apps share one storage area on your device, and each app could technically read the others' data. The apps are written to read only the shared numbers-only summary, and they load no code from anywhere else, which a security setting in every page enforces. If you'd rather keep one app's data apart, use it in a different browser.</p>
+
+<h2 id="leaves">What leaves your device, and when</h2>
+<h3 id="hosting">Loading the apps</h3>
+<p>The apps are hosted on GitHub Pages. Like any website, when your browser loads a page, GitHub receives technical information such as your IP address and browser type. Pulse doesn't see or use this. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub privacy statement</a>.</p>
+<h3 id="food-search">Food search and barcode lookups (Pulse Fitness only)</h3>
+<p>The built-in food list works without the internet. If you search online or scan a barcode, Pulse Fitness sends <b>the words you typed or the barcode number</b> to <a href="https://world.openfoodfacts.org/" rel="noopener">Open Food Facts</a>, a free, open food database, to look up nutrition values. Nothing else from your logs is sent. Open Food Facts also receives your IP address as part of the request. See the <a href="https://world.openfoodfacts.org/privacy" rel="noopener">Open Food Facts privacy policy</a>. The camera image used for scanning stays on your device.</p>
+<h3 id="reminders">Calendar reminders</h3>
+<p>Reminders are added to your own calendar, only if you choose to. <b>Google Calendar</b> opens Google with the reminder's title, time and a link back to the app filled in, and Google's <a href="https://policies.google.com/privacy" rel="noopener">privacy policy</a> applies once you save it. <b>Other calendar</b> downloads a small .ics file that you open in your calendar app, without sending anything.</p>
+<h3 id="links">Help and support links</h3>
+<p>The apps link to help services, such as Samaritans, Beat or MoneyHelper, chosen using your phone's language and region setting. That choice is made on your device. Nothing is sent unless you open a link.</p>
+
+<h2 id="insights">Insights across apps</h2>
+<p>Insights compare your own days, on your device, using the numbers-only summary. They appear only when there are enough days to compare and the gap is unlikely to be chance. They describe patterns in your logs and never claim that one thing causes another.</p>
+
+<h2 id="backups">Backups</h2>
+<p>Because your data lives only on your device, losing or resetting the device loses it, unless you have a backup. Each app can save a backup file, and any app can save one file covering all of them.</p>
+<ul>
+<li>A backup file contains everything you have logged in that app (or all apps), including notes, as <b>readable text</b>. Anyone who can open the file can read it.</li>
+<li>You can add a <b>passphrase</b> when saving. The file is then encrypted on your device (AES-GCM with a key made from your passphrase using PBKDF2), and can't be read or restored without the passphrase. Pulse can't recover a forgotten passphrase.</li>
+<li>Where the file goes (Downloads, a cloud drive, email) is up to you, and that service's terms apply.</li>
+</ul>
+
+<h2 id="delete">Deleting your data</h2>
+<ul>
+<li>In each app: Pulse Fitness, Settings, Erase all. Pulse Rest and Pulse Money, You, "Erase everything and start fresh".</li>
+<li>To remove everything at once, including the shared summary, clear the site data for nchain85-boop.github.io in your browser settings, or uninstall the home-screen app.</li>
+<li>Backup files you saved are yours to delete.</li>
+</ul>
+
+<h2 id="children">Children and safety</h2>
+<p>Pulse Fitness does not set calorie or weight targets for anyone under 18, and won't set a weight-loss goal for anyone underweight. The apps give general guidance only. They are not medical, mental health or financial advice.</p>
+
+<h2 id="changes">Changes and contact</h2>
+<p>If how Pulse handles information changes, this notice will be updated first, with a new date at the top. Questions or concerns: open an issue on the <a href="https://github.com/nchain85-boop/pulse" rel="noopener">Pulse repository on GitHub</a>. In the UK you can also contact the <a href="https://ico.org.uk/" rel="noopener">Information Commissioner's Office</a>.</p>
+</main>
+<footer class="wrap"><a href="./">Pulse home</a> · Pulse apps give general guidance only. They aren't medical or financial advice.</footer>
+</body>
+</html>

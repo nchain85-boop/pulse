@@ -1,0 +1,28 @@
+# Runs on every pull request and push to main: syntax check, unit tests, browser tests (Playwright + axe).
+# The site deploys from main through GitHub Pages; making this check required (Settings > Branches) stops a red build merging.
+name: Tests
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Syntax check every script
+        run: for f in $(git ls-files '*.js'); do node --check "$f" || exit 1; done
+      - name: Install Playwright and Chromium
+        run: npm install --no-save playwright@1.63.0 && npx playwright install --with-deps chromium
+      - name: Unit tests
+        run: npm test
+      - name: Browser tests
+        run: npm run test:e2e

@@ -1,0 +1,13 @@
+{
+  "name": "pulse",
+  "private": true,
+  "description": "The Pulse family landing page and privacy notice. No build step; these scripts only run the tests.",
+  "scripts": {
+    "test": "node --test tests/insights.test.js",
+    "test:e2e": "node --test --test-concurrency=1 tests/e2e/*.test.js",
+    "test:all": "npm test && npm run test:e2e"
+  },
+  "devDependencies": {
+    "axe-core": "^4.10.0"
+  }
+}
