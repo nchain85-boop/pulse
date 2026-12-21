@@ -29,9 +29,9 @@ header{padding-top:calc(28px + env(safe-area-inset-top));padding-bottom:8px}
 .apps{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));padding:12px 0 8px}
 .app{position:relative;overflow:hidden;border-radius:28px;padding:26px 24px 24px;color:#fff;display:flex;flex-direction:column;min-height:330px;isolation:isolate}
 .app::after{content:"";position:absolute;inset:auto -30% -45% auto;width:80%;aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.12);z-index:-1}
-.app.body{background:linear-gradient(160deg,var(--body),var(--body2))}
+.app.body{background:linear-gradient(160deg,#d9361a,#c4470e)}/* darker than --body so white text meets 4.5:1 */
 .app.mind{background:linear-gradient(160deg,#2e2a8c,var(--mind2))}
-.app.money{background:linear-gradient(160deg,var(--money),var(--money2))}
+.app.money{background:linear-gradient(160deg,var(--money),#13825b)}
 .app .tag{font:700 13px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
 .app .ic{width:56px;height:56px;border-radius:16px;background:rgba(255,255,255,.18);display:grid;place-items:center;margin:16px 0 18px}
 .app .ic svg{width:30px;height:30px}
